@@ -1,4 +1,3 @@
-Welcome to the pixel-chaos wiki!
 ```mermaid
 sequenceDiagram
     participant User
